@@ -1,0 +1,15 @@
+/home/lienou/GestionProjet/gestion-projets/src/main/java/com/gestionprojets/model/Technicien.java
+/home/lienou/GestionProjet/gestion-projets/src/main/java/com/gestionprojets/dao/ChefProjetDAO.java
+/home/lienou/GestionProjet/gestion-projets/src/main/java/com/gestionprojets/model/Projet.java
+/home/lienou/GestionProjet/gestion-projets/src/main/java/com/gestionprojets/dao/rapportDAO.java
+/home/lienou/GestionProjet/gestion-projets/src/main/java/com/gestionprojets/model/ChefProjet.java
+/home/lienou/GestionProjet/gestion-projets/src/main/java/com/gestionprojets/dao/TacheDAO.java
+/home/lienou/GestionProjet/gestion-projets/src/main/java/com/gestionprojets/model/Tache.java
+/home/lienou/GestionProjet/gestion-projets/src/main/java/com/gestionprojets/model/Rapport.java
+/home/lienou/GestionProjet/gestion-projets/src/main/java/com/gestionprojets/dao/TechnicienDAO.java
+/home/lienou/GestionProjet/gestion-projets/src/main/java/com/gestionprojets/model/Statut.java
+/home/lienou/GestionProjet/gestion-projets/src/main/java/com/gestionprojets/App.java
+/home/lienou/GestionProjet/gestion-projets/src/main/java/com/gestionprojets/dao/ProjetDAO.java
+/home/lienou/GestionProjet/gestion-projets/src/main/java/com/gestionprojets/model/Utilisateur.java
+/home/lienou/GestionProjet/gestion-projets/src/main/java/com/gestionprojets/dao/UtilisateurDAO.java
+/home/lienou/GestionProjet/gestion-projets/src/main/java/com/gestionprojets/config/DatabaseConnection.java

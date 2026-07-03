@@ -1,0 +1,15 @@
+com/gestionprojets/dao/ProjetDAO.class
+com/gestionprojets/dao/TechnicienDAO.class
+com/gestionprojets/dao/UtilisateurDAO.class
+com/gestionprojets/dao/rapportDAO.class
+com/gestionprojets/model/Rapport.class
+com/gestionprojets/model/Statut.class
+com/gestionprojets/model/Projet.class
+com/gestionprojets/config/DatabaseConnection.class
+com/gestionprojets/model/Tache.class
+com/gestionprojets/model/ChefProjet.class
+com/gestionprojets/App.class
+com/gestionprojets/dao/ChefProjetDAO.class
+com/gestionprojets/model/Technicien.class
+com/gestionprojets/model/Utilisateur.class
+com/gestionprojets/dao/TacheDAO.class

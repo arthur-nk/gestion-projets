@@ -1,7 +1,7 @@
 com/gestionprojets/dao/ProjetDAO.class
+com/gestionprojets/dao/RapportDAO.class
 com/gestionprojets/dao/TechnicienDAO.class
 com/gestionprojets/dao/UtilisateurDAO.class
-com/gestionprojets/dao/rapportDAO.class
 com/gestionprojets/model/Rapport.class
 com/gestionprojets/model/Statut.class
 com/gestionprojets/model/Projet.class
